@@ -5,6 +5,6 @@ Team Pages:
 * [Team03](team03)
 
 Shared Pages:
-[SCSS Notes](scssnotes)
-[User Info Access](userinfoaccess)
+* [SCSS Notes](scssnotes)
+* [User Info Access](userinfoaccess)
 
