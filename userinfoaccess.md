@@ -14,6 +14,8 @@ ngOnInit(): void {
 
       // set currentUser for your component (if needed)
       this.currentUser = auth.currentUser;
+
+      // do other things with user role ....
     })
   }
 ```
