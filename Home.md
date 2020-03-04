@@ -13,4 +13,4 @@ Welcome to the virtusa-project wiki Home Page!
 ### Shared Pages:
 * [SCSS Notes](scssnotes)
 * [User Info Access](userinfoaccess)
-
+* [Protected/Guard Routes](gaurdRoutes)
